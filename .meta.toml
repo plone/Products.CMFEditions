@@ -3,14 +3,14 @@
 # See the inline comments on how to expand/tweak this configuration file
 [meta]
 template = "default"
-commit-id = "2.11.2.dev0"
+commit-id = "2.13.1"
 
 [tox]
 test_matrix = {"6.2" = ["*"], "6.3" = ["*"]}
 
 [pyproject]
 codespell_ignores = "alog,ist,checkin"
-dependencies_ignores = "['plone.namedfile', 'z3c.blobfile', 'Products.CMFDiffTool']"
+dependencies_ignores = "['plone.namedfile', 'z3c.blobfile', 'Products.CMFDiffTool', 'plone.protect']"
 
 [pre_commit]
 extra_lines = """

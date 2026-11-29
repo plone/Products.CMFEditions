@@ -21,15 +21,15 @@ classifiers = [
     "Framework :: Zope :: 5",
     "Operating System :: OS Independent",
     "Programming Language :: Python",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
 ]
 license = "GPL-2.0-only"
 dynamic = ["readme"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     {name = "CMFEditions contributors",email = "collective-versioning@lists.sourceforge.net"},
 ]
@@ -131,7 +131,7 @@ profile = "plone"
 ##
 
 [tool.black]
-target-version = ["py310"]
+target-version = ["py311"]
 
 ##
 # Add extra configuration options in .meta.toml:
@@ -191,7 +191,7 @@ Zope = [
 ]
 python-dateutil = ['dateutil']
 pytest-plone = ['pytest', 'zope.pytestlayer', 'plone.testing', 'plone.app.testing']
-ignore-packages = ['plone.namedfile', 'z3c.blobfile', 'Products.CMFDiffTool']
+ignore-packages = ['plone.namedfile', 'z3c.blobfile', 'Products.CMFDiffTool', 'plone.protect']
 
 ##
 # Add extra configuration options in .meta.toml:
